@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+   box-sizing: border-box;
+}
+body{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:violet;
+}
+center{
+    width: 80%;
+    max-width: 800px;
+    padding: 35px;
+    background: blanchedalmond;
+    border-radius: 50px;
+    border: 1px solid rgb(159, 133, 178);
+    backdrop-filter: blur(10px);
+    box-shadow:
+    0 0 25px rgba(0,255,255,0.3),
+    0 0 50px rgba(123, 83, 27, 0.327);
+}
+h1{
+    color: black;
+    margin-bottom: 20px;
+    text-shadow: 5 5 10px solid rgb(115, 229, 107);
+}
+img{
+    width: 135px;
+    height: 135px;
+    margin: 15px;
+    border-radius: 40%;
+    cursor: pointer;
+    transition: 0.4s;
+    object-fit: cover;
+}
+img:hover{
+    transform: scale(1.12);
+    box-shadow: 0 0 25px black;
+}
+#u_s,
+#ai_s{
+    display: inline-block;
+    margin: 20px;
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow: 0 0 10px black;
+}
+#User{
+    color: red;
+    font-size: 28px;
+    margin-top: 15px;
+}
+#Ai{
+    color: darkblue;
+    font-size: 28px;
+    margin-top: 15px;
+}
+#Winner{
+    color: yellow;
+    font-size: 38px;
+    font-weight: bold;
+    margin-top: 15px;
+    text-shadow: 0 0 15px #0d7f2b;
+}
